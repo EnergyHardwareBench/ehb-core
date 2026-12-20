@@ -22,6 +22,7 @@ site:
       title: Documentation
       path: documentation
       icon: book-blank
+      condition: visitor.claims.isMember == true
       children:
         - type: space
           key: space-2
